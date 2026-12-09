@@ -2,7 +2,6 @@
 {
     public class CreateReservationDto
     {
-
         public string HouseId { get; set; }
 
         public string AppUserId { get; set; }
